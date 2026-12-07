@@ -287,8 +287,16 @@ a.pub:hover .pub-title { color: var(--blue-2); }
 @media (max-width: 480px) { .person { grid-template-columns: 72px minmax(0, 1fr); gap: 18px; } .avatar { width: 72px; height: 72px; } .avatar-initials { font-size: 22px; } }
 
 /* publications page */
-.year-block + .year-block { margin-top: 64px; }
-.year-head { font: 800 44px/1 var(--display); letter-spacing: -.03em; color: var(--blue); margin: 0 0 8px; }
+.year-block { border-top: 1px solid rgba(0,82,171,.18); padding: 18px 0; }
+.year-block:last-of-type { border-bottom: 1px solid rgba(0,82,171,.18); margin-bottom: 40px; }
+.year-head { display: flex; align-items: baseline; gap: 18px; cursor: pointer; list-style: none; margin: 0; padding: 4px 0; }
+.year-head::-webkit-details-marker { display: none; }
+.year-head .yr { font: 800 44px/1 var(--display); letter-spacing: -.03em; color: var(--blue); }
+.year-head .yr-count { font: 500 13px/1 var(--mono, 'IBM Plex Mono', monospace); letter-spacing: .06em; text-transform: uppercase; color: #5a6b82; }
+.year-head::after { content: "+"; margin-left: auto; font: 500 28px/1 var(--display); color: var(--blue); transition: transform .2s; }
+.year-block[open] > .year-head::after { content: "–"; }
+.year-head:focus-visible { outline: 2px solid var(--blue-2); outline-offset: 4px; }
+.year-block[open] > .pubs { margin-top: 14px; }
 .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 20px; }
 .book { background: var(--ink); color: var(--text); border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 10px; min-height: 220px; }
 .book-title { font: 700 19px/1.2 var(--display); letter-spacing: -.01em; flex: 1; }

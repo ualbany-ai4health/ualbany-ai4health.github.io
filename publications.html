@@ -13,12 +13,12 @@ lead: >-
   <div class="wrap">
     {% assign by_year = site.data.publications.articles | group_by: "year" | sort: "name" | reverse %}
     {% for y in by_year %}
-    <div class="year-block">
-      <h2 class="year-head">{{ y.name }}</h2>
+    <details class="year-block"{% if forloop.first %} open{% endif %}>
+      <summary class="year-head"><span class="yr">{{ y.name }}</span><span class="yr-count">{{ y.items.size }} {% if y.items.size == 1 %}paper{% else %}papers{% endif %}</span></summary>
       <div class="pubs">
         {% for p in y.items %}{% include publication.html p=p %}{% endfor %}
       </div>
-    </div>
+    </details>
     {% endfor %}
     <a class="more" href="https://scholar.google.com/citations?user=W6FLhskAAAAJ">Full list on Google Scholar →</a>
   </div>
