@@ -31,6 +31,11 @@ articles:
   venue: "Applied Sciences"
   year: 2026
   doi: "10.3390/app16094338"
+- title: "Migraine and Epilepsy Discrimination Using DTCWT and Random Subspace Ensemble Classifier"
+  authors: "Tuba Nur Subasi, Abdulhamit Subasi"
+  venue: "Machine Learning and Knowledge Extraction"
+  year: 2026
+  doi: "10.3390/make8020035"
 - title: "ContextualGraph-LLM: A multimodal framework for enhanced Darknet traffic analysis"
   authors: "Yujung Hwang, Furkan Kurt, Faruk Curebal, Omer Keskin, Abdulhamit Subasi"
   venue: "Expert Systems with Applications"
@@ -41,11 +46,41 @@ articles:
   venue: "IEEE Transactions on Instrumentation and Measurement"
   year: 2026
   doi: "10.1109/tim.2026.3701198"
+- title: "Emotion Recognition with Minimal Wearable Sensing: Multi-Domain Feature, Hybrid Feature Selection, and Personalized vs. Generalized Ensemble Model Analysis"
+  authors: "Muhammad Irfan, Anum Nawaz, Ayse Kosal Bulbul, Riku Klén, Abdulhamit Subasi, Tomi Westerlund, Wei Chen"
+  venue: "IEEE BIBM 2025 (conference)"
+  year: 2025
+  doi: "10.1109/bibm66473.2025.11356135"
+- title: "Electromyography Signal Classification With Artificial Intelligence for Detection of Neuromuscular Disorders Using a Large Clinically‐Acquired Database"
+  authors: "Mohamed Taha, Shuaiqi Huang, Xiaofeng Wang, Abdulhamit Subasi, John A. Morren"
+  venue: "Muscle & Nerve"
+  year: 2025
+  doi: "10.1002/mus.70087"
+- title: "Risk detection of breast cancer from MRI images using deep feature extraction and fine-tuning NCA feature selection"
+  authors: "Oznur Ozaltin, Abdulhamit Subasi, Tayeb Brahimi, Naila Marir, Akila Sarirete"
+  venue: "Journal of Statistical Computation and Simulation"
+  year: 2025
+  doi: "10.1080/00949655.2025.2582075"
+- title: "Smart IoT-Based Solutions for Neonatal Sleep Stratification: Single-Dual Channel EEG, AdaptiSelect, Multiview Fusion, and Rotational Ensemble Stacking"
+  authors: "Muhammad Irfan, Laishuan Wang, Yan Xu, Abdulhamit Subasi, Chen Chen, Riku Klén, Tomi Westerlund, Wei Chen"
+  venue: "IEEE Internet of Things Journal"
+  year: 2025
+  doi: "10.1109/jiot.2025.3558235"
+- title: "Graph-Structured Learning for Cyber Intrusion Detection in Electric Vehicle Charging Systems"
+  authors: "Yujung Hwang, Furkan Kurt, Abdulhamit Subasi"
+  venue: "IEEE CSCloud 2025 (conference)"
+  year: 2025
+  doi: "10.1109/cscloud66326.2025.00028"
 - title: "A Novel NICU Sleep State Stratification: Multiperspective Features, Adaptive Feature Selection and Ensemble Model"
   authors: "Muhammad Irfan, Abdulhamit Subasi, Zhenning Tang, Laishuan Wang, Yan Xu, Chen Chen, Tomi Westerlund, Wei Chen"
   venue: "IEEE Transactions on Biomedical Engineering"
   year: 2025
   doi: "10.1109/tbme.2025.3549584"
+- title: "Improved Brain Tumor Detection in MRI: Fuzzy Sigmoid Convolution in Deep Learning"
+  authors: "Muhammad Irfan, Anum Nawaz, Riku Klén, Abdulhamit Subasi, Tomi Westerlund, Wei Chen"
+  venue: "IJCNN 2025 (conference)"
+  year: 2025
+  doi: "10.1109/ijcnn64981.2025.11227858"
 - title: "Identifying Risk Factors of Substance Use in Finland: A Machine Learning Approach"
   authors: "Ali Ünlü, Pekka Hakkarainen, Karoliina Karjalainen, Tuukka Tammi, Abdulhamit Subasi"
   venue: "Substance Use & Misuse"
@@ -56,6 +91,31 @@ articles:
   venue: "Biomedical Signal Processing and Control"
   year: 2025
   doi: "10.1016/j.bspc.2024.107422"
+- title: "PPG Signal Processing and Artificial Intelligence based Non-Invasive Diabetes Identification"
+  authors: "Saeed Mian Qaisar, Abdulhamit Subasi, Abdul Malik Khan, Fatima Mian Qaisar"
+  venue: "IEEE WIDS-PSU 2025 (conference)"
+  year: 2025
+  doi: "10.1109/wids-psu64963.2025.00050"
+- title: "Ensemble Learning and Event-Based Feature Mining for Li-Ion Battery State Prediction"
+  authors: "Saeed Mian Qaisar, Abdulhamit Subasi"
+  venue: "IEEE LT 2025 (conference)"
+  year: 2025
+  doi: "10.1109/lt64002.2025.10940628"
+- title: "Substance use prediction using artificial intelligence techniques"
+  authors: "Ali Unlu, Abdulhamit Subasi"
+  venue: "Journal of Computational Social Science"
+  year: 2024
+  doi: "10.1007/s42001-024-00356-6"
+- title: "Fuzzy-Based Atrous Convolution for Brain Tumor Detection Using MRI"
+  authors: "Muhammad Irfan, Abdulhamit Subasi, Hassan Mehdi, Tomi Westerlund, Wei Chen"
+  venue: "IEEE PIC 2024 (conference)"
+  year: 2024
+  doi: "10.1109/pic62406.2024.10892686"
+- title: "Emotion Detection from ECG Signals with Continuous Wavelet Transform"
+  authors: "Tuğrul Artuğ, Abdulhamit Subasi"
+  venue: "TIPTEKNO 2024 (conference)"
+  year: 2024
+  doi: "10.1109/tiptekno63488.2024.10755271"
 - title: "Time Sequence Deep Learning Model for Ubiquitous Tabular Data with Unique 3D Tensors Manipulation"
   authors: "Adaleta Gicic, Dženana Đonko, Abdulhamit Subasi"
   venue: "Entropy"
@@ -71,6 +131,46 @@ articles:
   venue: "IEEE Access"
   year: 2024
   doi: "10.1109/access.2023.3346059"
+- title: "OzNet: A New Deep Learning Approach for Automated Classification of COVID-19 Computed Tomography Scans"
+  authors: "Oznur Ozaltin, Ozgur Yeniay, Abdulhamit Subasi"
+  venue: "Big Data"
+  year: 2023
+  doi: "10.1089/big.2022.0042"
+- title: "An IoT-Based Noncontact ECG System: Sole of the Feet/Hands Palm"
+  authors: "Muhammad Irfan, Peng Shun, Barkoum Betra Felix, Noman Mustafa, Saadullah Farooq Abbasi, Abdelwahed Nahli, Abdulhamit Subasi, Tomi Westerlund, Wei Chen"
+  venue: "IEEE Internet of Things Journal"
+  year: 2023
+  doi: "10.1109/jiot.2023.3283037"
+- title: "EEG-based emotion recognition using modified covariance and ensemble classifiers"
+  authors: "Abdulhamit Subasi, Saeed Mian Qaisar"
+  venue: "Journal of Ambient Intelligence and Humanized Computing"
+  year: 2023
+  doi: "10.1007/s12652-023-04715-5"
+- title: "Promoting accuracy in low-magnification histopathology grading: With augmentation and multi-dilation model"
+  authors: "Zonghan Gan, Abdulhamit Subasi"
+  venue: "Biomedical Signal Processing and Control"
+  year: 2023
+  doi: "10.1016/j.bspc.2023.105118"
+- title: "Risk prediction model for cannabis use with artificial intelligence approach"
+  authors: "Ali Unlu, Pekka Hakkarainen, Karoliina Karjalainen, Abdulhamit Subasi"
+  venue: "Journal of Substance Use"
+  year: 2023
+  doi: "10.1080/14659891.2023.2242961"
+- title: "Automated facial expression recognition using novel textural transformation"
+  authors: "Turker Tuncer, Sengul Dogan, Abdulhamit Subasi"
+  venue: "Journal of Ambient Intelligence and Humanized Computing"
+  year: 2023
+  doi: "10.1007/s12652-023-04612-x"
+- title: "Intelligent credit scoring using deep learning methods"
+  authors: "Adaleta Gicić, Dženana Đonko, Abdulhamit Subasi"
+  venue: "Concurrency and Computation: Practice and Experience"
+  year: 2023
+  doi: "10.1002/cpe.7637"
+- title: "Automated and accurate focal EEG signal detection method based on the cube pattern"
+  authors: "Turker Tuncer, Sengul Dogan, M. Cagri Kaya, Abdulhamit Subasi"
+  venue: "Multimedia Tools and Applications"
+  year: 2023
+  doi: "10.1007/s11042-023-14430-0"
 
 # Books (authored or edited by the lab director), newest first.
 books:
