@@ -396,3 +396,5 @@ a.pub:hover .pub-title { color: var(--blue-2); }
 .pub-kind { display: block; width: fit-content; margin-bottom: 4px; padding: 2px 8px; border-radius: 999px; font: 500 10px/1.5 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); background: rgba(0,82,171,.09); }
 .pub-kind.k-preprint { color: #0b6b62; background: rgba(16,214,194,.16); }
 .pub-kind.k-book-chapter { color: #5a6b82; background: rgba(90,107,130,.13); }
+.pub-kind { margin-left: auto; }
+@media (max-width: 760px) { .pub-kind { margin-left: 0; } }
