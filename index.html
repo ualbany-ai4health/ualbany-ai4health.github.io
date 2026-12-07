@@ -72,7 +72,7 @@ scripts:
     <p class="kicker">Recent publications</p>
     <h2 class="section-title focus">What we published <span class="teal">lately.</span></h2>
     <div class="pubs">
-      {% assign recent = site.data.publications.articles | where_exp: "p", "p.kind == 'Journal article' or p.kind == 'Conference paper'" %}{% for p in recent limit:3 %}{% include publication.html p=p %}{% endfor %}
+      {% assign shown = 0 %}{% for p in site.data.publications.articles %}{% if shown < 3 and p.kind == 'Journal article' or shown < 3 and p.kind == 'Conference paper' %}{% include publication.html p=p %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
     </div>
     <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
   </div>
